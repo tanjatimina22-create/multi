@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Мультимедіа приклади</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Приклади мультимедіа в HTML5</h1>
+
+  <h2>1. Відео з YouTube (iframe)</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/watch?v=TQ1n2iE-u0E&t=6s" 
+            frameborder="0" allowfullscreen></iframe>
+  </div>
+
+  <h2>2. Локальне відео (video)</h2>
+  <div class="video-container">
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+      Ваш браузер не підтримує відео.
+    </video>
+  </div>
+
+  <h2>3. Музика (audio)</h2>
+  <div class="audio-container">
+    <audio controls>
+      <source src="music.mp3" type="audio/mpeg">
+      Ваш браузер не підтримує аудіо.
+    </audio>
+  </div>
+</body>
+</html>
